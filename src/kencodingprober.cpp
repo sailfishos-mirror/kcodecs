@@ -241,11 +241,11 @@ QByteArray KEncodingProber::encoding() const
 float KEncodingProber::confidence() const
 {
     if (!d->mProber) {
-        return 0.0;
+        return 0.0f;
     }
     if ((d->mProberState == FoundIt) && (d->mBomLen == 4)) {
         if (auto bomResult = checkBom(d->mBom); bomResult[0] != '\0') {
-            return 0.99;
+            return 0.99f;
         }
     }
 

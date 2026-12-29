@@ -56,7 +56,7 @@ float CharDistributionAnalysis::GetConfidence()
     }
 
     // Add bias to reduce confidence for low counts
-    float confidence = ((charCount + 0.1) * cdfBins) / (charWeight + 3.2);
+    float confidence = ((charCount + 0.1f) * cdfBins) / (charWeight + 3.2f);
 
     return std::min(confidence, SURE_YES);
 }
