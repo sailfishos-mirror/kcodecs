@@ -19,14 +19,14 @@
 
 static constexpr std::array<const float, 8> Big5CategoryCDF
 {
-    0.57851, // [0, 255)
-    0.74851, // [256, 511)
-    0.835,   // [512, 767) (interpolated)
-    0.89384, // (768, 1023)
-    0.925,   // (1024, 1279) (interpolated)
-    0.947,   // (1280, 1535) (interpolated)
-    0.963,   // (1536, 1767) (interpolated)
-    0.97583, // (1768, 2047)
+    0.57851f, // [0, 255)
+    0.74851f, // [256, 511)
+    0.835f,   // [512, 767) (interpolated)
+    0.89384f, // [768, 1023)
+    0.925f,   // [1024, 1279) (interpolated)
+    0.947f,   // [1280, 1535) (interpolated)
+    0.963f,   // [1536, 1767) (interpolated)
+    0.97583f, // [1768, 2047)
 };
 
 //Char to FreqOrder table ,

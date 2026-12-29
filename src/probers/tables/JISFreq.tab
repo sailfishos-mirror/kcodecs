@@ -20,14 +20,14 @@
 
 static constexpr std::array<const float, 8> JISCategoryCDF
 {
-    0.85710, // [0, 255)
-    0.92635, // [256, 511)
-    0.955,   // [512, 767) (interpolated)
-    0.97130, // (768, 1023)
-    0.980,   // (1024, 1279) (interpolated)
-    0.986,   // (1280, 1535) (interpolated)
-    0.991,   // (1536, 1767) (interpolated)
-    0.99431, // (1768, 2047)
+    0.85710f, // [0, 255)
+    0.92635f, // [256, 511)
+    0.955f,   // [512, 767) (interpolated)
+    0.97130f, // [768, 1023)
+    0.980f,   // [1024, 1279) (interpolated)
+    0.986f,   // [1280, 1535) (interpolated)
+    0.991f,   // [1536, 1767) (interpolated)
+    0.99431f, // [1768, 2047)
 };
 
 //Char to FreqOrder table ,

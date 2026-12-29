@@ -18,14 +18,14 @@
 
 static constexpr std::array<const float, 8> GB2312CategoryCDF
 {
-    0.65,    // [0, 255) (estimated)
-    0.79,    // [256, 511)
-    0.87,    // [512, 767) (interpolated)
-    0.92,    // (768, 1023)
-    0.949,   // (1024, 1279) (interpolated)
-    0.962,   // (1280, 1535) (interpolated)
-    0.974,   // (1536, 1767) (interpolated)
-    0.98,    // (1768, 2047)
+    0.65f,    // [0, 255) (estimated)
+    0.79f,    // [256, 511)
+    0.87f,    // [512, 767) (interpolated)
+    0.92f,    // [768, 1023)
+    0.949f,   // [1024, 1279) (interpolated)
+    0.962f,   // [1280, 1535) (interpolated)
+    0.974f,   // [1536, 1767) (interpolated)
+    0.98f,    // [1768, 2047)
 };
 
 static constexpr std::array<const short, 3760> GB2312CodeToFreqOrder

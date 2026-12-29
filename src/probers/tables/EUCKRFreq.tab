@@ -17,14 +17,14 @@
 
 static constexpr std::array<const float, 8> EUCKRCategoryCDF
 {
-    0.92,    // [0, 255)
-    0.986,   // [256, 511)
-    0.993,   // [512, 767) (interpolated)
-    0.99944, // (768, 1023)
-    0.99966, // (1024, 1279) (interpolated)
-    0.99977, // (1280, 1535) (interpolated)
-    0.99988, // (1536, 1767) (interpolated)
-    0.99999, // (1768, 2047)
+    0.92f,    // [0, 255)
+    0.986f,   // [256, 511)
+    0.993f,   // [512, 767) (interpolated)
+    0.99944f, // [768, 1023)
+    0.99966f, // [1024, 1279) (interpolated)
+    0.99977f, // [1280, 1535) (interpolated)
+    0.99988f, // [1536, 1767) (interpolated)
+    0.99999f, // [1768, 2047)
 };
 
 //Char to FreqOrder table ,
