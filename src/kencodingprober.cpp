@@ -188,7 +188,7 @@ void KEncodingProber::reset()
 
 KEncodingProber::ProberState KEncodingProber::feed(QByteArrayView data)
 {
-    if (!d->mProber) {
+    if (!d->mProber || data.isEmpty()) {
         return d->mProberState;
     }
     if (d->mProberState == Probing) {
